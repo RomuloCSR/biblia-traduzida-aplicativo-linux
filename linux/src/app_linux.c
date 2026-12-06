@@ -1,5 +1,5 @@
 /* =============================================================================
-- PROJETO: Bíblia Traduzida — Aplicativo para Linux 1.0
+- PROJETO: Bíblia Traduzida — Aplicativo para Linux 1.1
 - OBJETIVO: Janela GTK + WebKitGTK que abre a tela única do leitor (ui/index.html).
 -           Estrutura copiada do Quiz Bíblico para Linux (que veio do App Linux ARC-1911), sem kernel.
 - AUTOR: Romulo CSR (GitHub: RomuloCSR)

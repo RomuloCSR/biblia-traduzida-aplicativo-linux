@@ -1,12 +1,12 @@
 #!/bin/bash
-# empacotar.sh - gera release-1.0/BibliaTraduzida-Linux.tar.gz (fora do git) (pasta BibliaTraduzida com o
+# empacotar.sh - gera release-1.1/BibliaTraduzida-Linux.tar.gz (fora do git) (pasta BibliaTraduzida com o
 # programa biblia-traduzida, ui/, ícone, instalar-menu.sh, desinstalar.sh e LEIA-ME.txt).
 # A pasta ui/ é copiada da raiz do repositório a cada vez (não duplique à mão).
 # Uso (WSL):  bash linux/empacotar.sh   (na pasta deste repositório) [nome.tar.gz]
 set -e
 cd "$(dirname "$0")"
 NOME="${1:-BibliaTraduzida-Linux.tar.gz}"
-SAIDA="$(cd .. && pwd)/release-1.0"  # raiz deste repositório
+SAIDA="$(cd .. && pwd)/release-1.1"  # raiz deste repositório
 mkdir -p "$SAIDA"
 
 # Compila numa pasta do Linux (no disco do Windows as permissões não funcionam)
@@ -24,7 +24,7 @@ cp biblia-traduzida.png instalar-menu.sh desinstalar.sh "$P/"
 sed -i 's/\r$//' "$P/instalar-menu.sh" "$P/desinstalar.sh"
 
 cat > "$P/LEIA-ME.txt" <<'EOF'
-Bíblia Traduzida - Versão 12.2026 - Aplicativo para Linux 1.0
+Bíblia Traduzida - Versão 12.2026 - Aplicativo para Linux 1.1
 
 PARA ABRIR
 Dê dois cliques em "biblia-traduzida" (se perguntar, escolha "Executar").
@@ -48,7 +48,7 @@ Se disser que o arquivo não é executável, no Terminal, dentro desta pasta:
 PRECISA DE
 Ubuntu 24.04 ou mais novo, ou outro Linux equivalente.
 
-Projeto aberto: https://github.com/RomuloCSR/biblia-traduzida
+Projeto aberto: https://github.com/RomuloCSR/biblia-traduzida-aplicativo-linux
 Site: https://www.biblialivre.app.br/biblia-traduzida/
 Gratuito, sem anúncios e sem coleta de dados.
 Doação espontânea para a obra via PIX: 21980934118

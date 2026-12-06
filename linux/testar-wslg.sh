@@ -3,10 +3,10 @@
 # Uso (PowerShell): wsl -e bash linux/testar-wslg.sh   (na pasta deste repositório)
 set -e
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz deste repositório, onde quer que esteja
-CAP="$RAIZ/release-1.0/_capturas"
+CAP="$RAIZ/release-1.1/_capturas"
 T="$HOME/kc-traduzida-linux-teste"
 rm -rf "$T"; mkdir -p "$T" "$CAP"
-tar -xzf "$RAIZ/release-1.0/BibliaTraduzida-Linux.tar.gz" -C "$T"
+tar -xzf "$RAIZ/release-1.1/BibliaTraduzida-Linux.tar.gz" -C "$T"
 cd "$T/BibliaTraduzida"
 ls -l
 export DISPLAY="${DISPLAY:-:0}" WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/mnt/wslg/runtime-dir}"
@@ -22,6 +22,7 @@ tela 07-azul-escuro    '?tema=escuro&cor=azul&cap=19-23'
 tela 08-sobre          '?tema=claro&sobre=1'
 tela 09-sobre-escuro   '?tema=escuro&sobre=1'
 tela 10-livros         '?tema=claro&livros=1&cap=43-3'
+tela 12-inicio         '?tema=claro&inicio=1&cap=40-1'
 echo "== sem parâmetro (guarda no ~/.local/share/biblia-traduzida):"
 tela 11-abrir-normal ''
 find "$HOME/.local/share/biblia-traduzida" -type f | head -5
